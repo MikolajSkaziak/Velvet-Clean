@@ -52,7 +52,6 @@ const ogImage = new URL('/og.jpg', Astro.site).href;
     <meta name="twitter:card" content="summary_large_image" />
 
     {schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />}
-    {schema && <script type="application/ld+json" set:html
 
   </head>
   <body>
