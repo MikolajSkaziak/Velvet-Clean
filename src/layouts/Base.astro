@@ -52,9 +52,9 @@ const ogImage = new URL('/og.jpg', Astro.site).href;
     <meta name="twitter:card" content="summary_large_image" />
 
     {schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />}
+    {schema && <script type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')} />}
   </head>
   <body>
-    <a class="skip" href="#top">Przejdź do treści</a>  <body>
     <a class="skip" href="#top">Przejdź do treści</a>
     <div id="vc-break" style="background:#14213d;color:#e8cf9a;text-align:center;padding:10px 16px;font-size:15px;line-height:1.4">
       🎄 Przed świętami pracujemy do 23.12 · przerwa 24–27.12 · wracamy w poniedziałek 28.12
@@ -68,8 +68,6 @@ const ogImage = new URL('/og.jpg', Astro.site).href;
         vcBanner.textContent = '🎄 Przerwa świąteczna do 27.12 · wracamy w poniedziałek 28.12 — zostaw wiadomość, odpowiemy po powrocie';
       }
     </script>
-    <slot />
-  </body>
     <slot />
   </body>
 </html>
