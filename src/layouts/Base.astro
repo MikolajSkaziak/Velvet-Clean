@@ -1,15 +1,4 @@
-<div id="vc-break" style="background:#14213d;color:#e8cf9a;text-align:center;padding:10px 16px;font-size:15px;line-height:1.4">
-  🎄 Przed świętami pracujemy do 23.12 · przerwa 24–27.12 · wracamy w poniedziałek 28.12
-</div>
-<script>
-  const vcNow = new Date();
-  const vcBanner = document.getElementById('vc-break');
-  if (vcNow >= new Date('2026-12-28T00:00:00+01:00')) {
-    vcBanner.remove();
-  } else if (vcNow >= new Date('2026-12-24T00:00:00+01:00')) {
-    vcBanner.textContent = '🎄 Przerwa świąteczna do 27.12 · wracamy w poniedziałek 28.12 — zostaw wiadomość, odpowiemy po powrocie';
-  }
-</script>
+---
 import '@fontsource/saira-extra-condensed/300.css';
 import '@fontsource/saira-extra-condensed/400.css';
 import '@fontsource/saira-extra-condensed/500.css';
