@@ -67,12 +67,12 @@ export interface Pair {
 }
 
 export const pairs: Pair[] = [
-  { furniture: 'Materac', problem: 'Zaciek', before: materacPrzed, after: materacPo, beforeAlt: 'Materac z żółtym zaciekiem przed praniem', afterAlt: 'Ten sam materac po praniu, bez zacieku' },
-  { furniture: 'Fotel', problem: 'Plamy', before: fotelPrzed, after: fotelPo, beforeAlt: 'Żółty podłokietnik fotela z plamami przed praniem', afterAlt: 'Podłokietnik fotela po praniu' },
-  { furniture: 'Narożnik', problem: 'Zacieki', before: naroznikPrzed, after: naroznikPo, beforeAlt: 'Ciemny narożnik z zaciekami przed praniem', afterAlt: 'Ciemny narożnik po praniu' },
-  { furniture: 'Kanapa', problem: 'Codzienny brud', before: siedziskoPrzed, after: siedziskoPo, beforeAlt: 'Niebieskie siedzisko kanapy z zabrudzeniami przed praniem', afterAlt: 'Niebieskie siedzisko kanapy po praniu' },
-  { furniture: 'Auto', problem: 'Zabrudzenia', before: autoPrzed, after: autoPo, beforeAlt: 'Tylna kanapa samochodu przed praniem', afterAlt: 'Tylna kanapa samochodu po praniu' },
-  { furniture: 'Dywan', problem: 'Kurz i plamy', before: dywanPrzed, after: dywanPo, beforeAlt: 'Owalny dywan przed praniem', afterAlt: 'Owalny dywan po praniu' },
+  { furniture: 'Materac', problem: 'Zaciek', before: materacPrzed, after: materacPo, beforeAlt: 'Jasny materac z zaciekami przed praniem', afterAlt: 'Ten sam materac po praniu, bez zacieków' },
+  { furniture: 'Fotel', problem: 'Plamy', before: fotelPrzed, after: fotelPo, beforeAlt: 'Jasny fotel z plamami na siedzisku przed praniem', afterAlt: 'Ten sam fotel po praniu, czyste siedzisko' },
+  { furniture: 'Narożnik', problem: 'Zacieki', before: naroznikPrzed, after: naroznikPo, beforeAlt: 'Szary narożnik z zabrudzeniami przed praniem', afterAlt: 'Ten sam szary narożnik po praniu' },
+  { furniture: 'Kanapa', problem: 'Codzienny brud', before: siedziskoPrzed, after: siedziskoPo, beforeAlt: 'Ciemna kanapa z zabrudzeniami na siedzisku przed praniem', afterAlt: 'Ta sama ciemna kanapa po praniu' },
+  { furniture: 'Auto', problem: 'Zabrudzenia', before: autoPrzed, after: autoPo, beforeAlt: 'Jasny fotel samochodowy z zabrudzeniami przed praniem', afterAlt: 'Czyste jasne fotele samochodowe po praniu' },
+  { furniture: 'Dywan', problem: 'Kurz i plamy', before: dywanPrzed, after: dywanPo, beforeAlt: 'Czarny dywan w białą kratę przed praniem', afterAlt: 'Ten sam czarny dywan w białą kratę po praniu' },
 ];
 
 /** Prices are "od" (from) amounts from the client's flyer; still to be confirmed by the owner. */
